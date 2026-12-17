@@ -1,22 +1,124 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1c1f24;
+  background: #eef1f5;
+}
 
-#homePage {
-    display: none;
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
 }
-body.logged #loginPage {
-    display: none;
+
+.card {
+  width: min(100%, 380px);
+  background: #fff;
+  border: 1px solid #d8dde4;
+  border-radius: 10px;
+  padding: 28px;
 }
-body.logged #homePage {
-    display: flex;
+
+h1 {
+  font-size: 1.35rem;
+  margin: 0 0 6px;
 }
-.page {
-    width: 100vw;
-    height: 100vh;
-    background-color: lightblue;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-justify-content: center;
+
+h2 {
+  font-size: 0.95rem;
+  margin: 20px 0 8px;
 }
-.page > * {
-    width: 300px;
+
+.hint {
+  color: #5a6270;
+  margin: 0 0 18px;
+  line-height: 1.45;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+input {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #c3cad4;
+  border-radius: 6px;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #2f6fdf;
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #2f6fdf;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+button.link,
+a.link {
+  background: none;
+  color: #2f6fdf;
+  padding: 0;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+a.link {
+  display: inline-block;
+  margin: 10px 0 18px;
+}
+
+.switch {
+  margin: 18px 0 0;
+  font-size: 0.9rem;
+}
+
+.secret {
+  display: block;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  padding: 12px;
+  background: #f4f6f9;
+  border: 1px solid #d8dde4;
+  border-radius: 6px;
+  word-break: break-all;
+}
+
+.events {
+  margin: 0 0 20px;
+  padding-left: 20px;
+  font-size: 0.88rem;
+  color: #3d4450;
+  line-height: 1.6;
+}
+
+.error {
+  color: #b42318;
+  margin: 14px 0 0;
+  min-height: 1.2em;
 }
