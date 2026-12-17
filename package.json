@@ -1,17 +1,26 @@
 {
-  "name": "2FA",
+  "name": "multi-factor-auth",
   "version": "1.0.0",
-  "description": "",
+  "description": "Password and TOTP two-factor sign-in with lockout and an audit log",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "test": "node --test"
   },
-  "keywords": [],
+  "keywords": [
+    "2fa",
+    "totp",
+    "mfa",
+    "express",
+    "authentication"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "cookie-parser": "^1.4.6",
-    "express": "^4.18.2",
-    "node-json-db": "^2.1.3"
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
